@@ -1,6 +1,6 @@
 {
   "name": "same-time-limit",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "description": "Run tasks in parallel with a limit.",
   "main": "lib/index.js",
   "directories": {
